@@ -1,0 +1,192 @@
+{
+  "name": "Past Light — GLEIF LEI KYB & Ownership Risk Daily Alert",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days",
+              "daysInterval": 1,
+              "triggerAtHour": 10,
+              "triggerAtMinute": 15
+            }
+          ]
+        }
+      },
+      "id": "pl-gleif-schedule",
+      "name": "Daily GLEIF KYB Check",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/zhengheee~gleif-lei-kyb-diff/run-sync-get-dataset-items",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{ $env.APIFY_API_TOKEN }}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"query\": \"\",\n  \"countries\": [\"US\", \"GB\", \"DE\", \"IE\", \"LU\"],\n  \"registrationStatuses\": [],\n  \"resolveParents\": true,\n  \"maxItems\": 35\n}",
+        "options": {
+          "timeout": 120000
+        }
+      },
+      "id": "pl-gleif-apify",
+      "name": "Run Apify GLEIF LEI KYB Diff",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        480,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "priority-is-high",
+              "leftValue": "={{ $json.priority }}",
+              "rightValue": "HIGH",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "pl-gleif-if",
+      "name": "High Risk KYB Alert?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        740,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "const r = $json;\nconst flags = Array.isArray(r.signal_flags) ? r.signal_flags.join(', ') : '';\nconst bics = Array.isArray(r.bic_codes) && r.bic_codes.length ? r.bic_codes.join(', ') : 'none';\nconst parent = r.ultimate_parent_name ? `${r.ultimate_parent_name} (${r.ultimate_parent_lei})` : (r.ultimate_parent_exception || 'None reported');\nconst lines = [\n  `[GLEIF KYB | ${r.priority || 'HIGH'}] ${r.legal_name || r.lei}`,\n  `LEI: ${r.lei || ''} | Jurisdiction: ${r.jurisdiction || 'n/a'} | Entity: ${r.entity_status || 'n/a'} / Reg: ${r.registration_status || 'n/a'}`,\n  `Conformity: ${r.conformity_flag || 'n/a'} | Updated: ${r.last_update_date || 'n/a'} | Renewal: ${r.next_renewal_date || 'n/a'}`,\n  `Ultimate Parent: ${parent}`,\n  `SWIFT BIC: ${bics}`,\n  `Risk Signals: ${flags || 'HIGH'}`,\n  `SHA-256: ${r.snapshot_sha256 || ''}`,\n  `GLEIF URL: ${r.gleif_url || ''}`\n];\nreturn {\n  json: {\n    lei: r.lei,\n    legal_name: r.legal_name,\n    priority: r.priority,\n    signal_flags: r.signal_flags || [],\n    entity_status: r.entity_status,\n    registration_status: r.registration_status,\n    conformity_flag: r.conformity_flag,\n    jurisdiction: r.jurisdiction,\n    ultimate_parent_lei: r.ultimate_parent_lei,\n    ultimate_parent_name: r.ultimate_parent_name,\n    ultimate_parent_exception: r.ultimate_parent_exception,\n    bic_codes: r.bic_codes || [],\n    last_update_date: r.last_update_date,\n    snapshot_sha256: r.snapshot_sha256,\n    gleif_url: r.gleif_url,\n    alert_text: lines.join('\\n')\n  }\n};"
+      },
+      "id": "pl-gleif-format",
+      "name": "Format GLEIF KYB Alert",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        980,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.ALERT_WEBHOOK_URL }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ text: $json.alert_text, lei: $json.lei, legal_name: $json.legal_name, priority: $json.priority, signal_flags: $json.signal_flags, entity_status: $json.entity_status, registration_status: $json.registration_status, conformity_flag: $json.conformity_flag, jurisdiction: $json.jurisdiction, ultimate_parent_lei: $json.ultimate_parent_lei, ultimate_parent_name: $json.ultimate_parent_name, ultimate_parent_exception: $json.ultimate_parent_exception, bic_codes: $json.bic_codes, last_update_date: $json.last_update_date, snapshot_sha256: $json.snapshot_sha256, gleif_url: $json.gleif_url }) }}",
+        "options": {
+          "timeout": 15000
+        }
+      },
+      "id": "pl-gleif-webhook",
+      "name": "Push Slack / Webhook Alert",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1220,
+        240
+      ]
+    }
+  ],
+  "connections": {
+    "Daily GLEIF KYB Check": {
+      "main": [
+        [
+          {
+            "node": "Run Apify GLEIF LEI KYB Diff",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run Apify GLEIF LEI KYB Diff": {
+      "main": [
+        [
+          {
+            "node": "High Risk KYB Alert?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "High Risk KYB Alert?": {
+      "main": [
+        [
+          {
+            "node": "Format GLEIF KYB Alert",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        []
+      ]
+    },
+    "Format GLEIF KYB Alert": {
+      "main": [
+        [
+          {
+            "node": "Push Slack / Webhook Alert",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "1",
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}
