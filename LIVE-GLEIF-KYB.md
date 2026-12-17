@@ -2,7 +2,7 @@
 
 Automatically refreshed daily at **08:45 UTC** directly from the official **GLEIF v1 JSON:API** (`api.gleif.org/api/v1/lei-records`) — zero API keys, zero HTML scraping.
 
-- **Last Refreshed (UTC)**: `2026-12-17T17:26:49Z`
+- **Last Refreshed (UTC)**: `2026-12-17T17:28:26Z`
 - **Tracked Jurisdictions (US/GB/DE/IE/LU/NL) Total Entities**: `1183427`
 - **Snapshot Coverage**: `30` most recently updated entities
 - **High Risk Priority**: `3` | **Status Alerts (Lapsed/Merged/Retired/Inactive)**: `0` | **Non-Conforming**: `3` | **Ultimate Parent Resolved**: `0`
