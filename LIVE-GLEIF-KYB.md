@@ -2,10 +2,10 @@
 
 Automatically refreshed daily at **08:45 UTC** directly from the official **GLEIF v1 JSON:API** (`api.gleif.org/api/v1/lei-records`) — zero API keys, zero HTML scraping.
 
-- **Last Refreshed (UTC)**: `2026-12-19T08:48:20Z`
-- **Tracked Jurisdictions (US/GB/DE/IE/LU/NL) Total Entities**: `1184254`
+- **Last Refreshed (UTC)**: `2026-12-20T08:48:04Z`
+- **Tracked Jurisdictions (US/GB/DE/IE/LU/NL) Total Entities**: `1184280`
 - **Snapshot Coverage**: `30` most recently updated entities
-- **High Risk Priority**: `10` | **Status Alerts (Lapsed/Merged/Retired/Inactive)**: `6` | **Non-Conforming**: `4` | **Ultimate Parent Resolved**: `4`
+- **High Risk Priority**: `15` | **Status Alerts (Lapsed/Merged/Retired/Inactive)**: `14` | **Non-Conforming**: `3` | **Ultimate Parent Resolved**: `0`
 
 > Need custom counterparty LEI watchlists, automated AML/KYB alerts, MCP tools, or Slack/CRM risk routing? Run the hosted Apify Actor: **[https://apify.com/zhengheee/gleif-lei-kyb-diff](https://apify.com/zhengheee/gleif-lei-kyb-diff)**
 
@@ -13,36 +13,36 @@ Automatically refreshed daily at **08:45 UTC** directly from the official **GLEI
 
 | Priority | LEI & Legal Name | Jurisdiction | Entity / Reg Status | Conformity | Ultimate Parent / Exception | Updated | SHA-256 (12) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `HIGH` | [A8WLLLHJKX1MW5QPZU93](https://search.gleif.org/#/record/A8WLLLHJKX1MW5QPZU93) — MFS HIGH YIELD MUNICIPAL TRUST | `US-MA` | `INACTIVE` / `RETIRED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-18` | `44161838a452` |
-| `HIGH` | [25490097Y6R0GV6CWE07](https://search.gleif.org/#/record/25490097Y6R0GV6CWE07) — SANDSTONE APARTMENTS, LLC | `US-IN` | `ACTIVE` / `ISSUED` | `NON_CONFORMING` | NO_LEI | `2026-12-18` | `53d175a3c8e9` |
-| `HIGH` | [5493007VF4IWXBRDDR11](https://search.gleif.org/#/record/5493007VF4IWXBRDDR11) — SFT Nomura Growth Fund | `US` | `INACTIVE` / `RETIRED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-18` | `6ff7ce3f6b5f` |
-| `HIGH` | [254900OHFCM9EVTJVZ13](https://search.gleif.org/#/record/254900OHFCM9EVTJVZ13) — Defiance Daily Target 2X Long RCAT ETF | `US` | `INACTIVE` / `RETIRED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-18` | `f5038c5a04ad` |
-| `HIGH` | [254900GMKZJWR0GNXH19](https://search.gleif.org/#/record/254900GMKZJWR0GNXH19) — DEFIANCE DAILY TARGET 2X LONG COPPER MINERS ET | `US` | `INACTIVE` / `RETIRED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-18` | `5eddc30a7fde` |
-| `HIGH` | [254900OBKKWJ4FH4MS68](https://search.gleif.org/#/record/254900OBKKWJ4FH4MS68) — Defiance Daily Target 2x Long KEEL ETF | `US` | `INACTIVE` / `RETIRED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-18` | `8418cbb9ff31` |
-| `HIGH` | [254900DMK2WIWISWF823](https://search.gleif.org/#/record/254900DMK2WIWISWF823) — CTTL LLC | `US-DE` | `ACTIVE` / `ISSUED` | `NON_CONFORMING` | NO_LEI | `2026-12-18` | `212d754e2087` |
-| `HIGH` | [529900PEEQ4IP4TXKH33](https://search.gleif.org/#/record/529900PEEQ4IP4TXKH33) — Oak Harvest Long/Short Hedged Equity Fund | `US` | `INACTIVE` / `RETIRED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-18` | `45b7ad6519e1` |
-| `HIGH` | [5493001JFSOF44XM0T05](https://search.gleif.org/#/record/5493001JFSOF44XM0T05) — STONEX PRECIOUS METALS LLC | `US-DE` | `ACTIVE` / `ISSUED` | `NON_CONFORMING` | STONEX GROUP INC. | `2026-12-18` | `6da35eedfad9` |
-| `HIGH` | [549300HA3M2MI3Z1BL53](https://search.gleif.org/#/record/549300HA3M2MI3Z1BL53) — GAIN CAPITAL GROUP, LLC | `US-DE` | `ACTIVE` / `ISSUED` | `NON_CONFORMING` | STONEX GROUP INC. | `2026-12-18` | `fe89aeae124c` |
-| `MEDIUM` | [529900ZADIP7H9RVM759](https://search.gleif.org/#/record/529900ZADIP7H9RVM759) — KAPP GmbH & Co. KG | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-18` | `6f79445565c5` |
-| `MEDIUM` | [254900299R9KF5UH9O95](https://search.gleif.org/#/record/254900299R9KF5UH9O95) — TOYOTA LEASE OWNER TRUST 2025-A | `US-DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | TOYOTA REVOLVING NOTE DEPOSITOR LLC | `2026-12-18` | `bd9e50bff627` |
-| `MEDIUM` | [254900EGQCZ0NO28C305](https://search.gleif.org/#/record/254900EGQCZ0NO28C305) — Optex Markets LLC | `US-DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | DRW HOLDINGS, LLC | `2026-12-18` | `22be3bbbb5e5` |
-| `LOW` | [529900O42GQRTS447C34](https://search.gleif.org/#/record/529900O42GQRTS447C34) — Revenia GmbH | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-18` | `257fc17561c1` |
-| `LOW` | [529900LY30UTMD68VJ94](https://search.gleif.org/#/record/529900LY30UTMD68VJ94) — Klein AG | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-18` | `71098df1884d` |
-| `LOW` | [529900JBVB9X0F7EEC58](https://search.gleif.org/#/record/529900JBVB9X0F7EEC58) — Wasserversorgung-Ostsaar Gesellschaft mit besc | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-18` | `fda30127bd65` |
-| `LOW` | [529900ISRHGMPW20ZL26](https://search.gleif.org/#/record/529900ISRHGMPW20ZL26) — Acerba GmbH & Co. KG | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-18` | `e382ac19c330` |
-| `LOW` | [213800STBTKLOIKSIW28](https://search.gleif.org/#/record/213800STBTKLOIKSIW28) — AMARIZ LIMITED | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-18` | `e72a5cca7ea6` |
-| `LOW` | [2549004XFS844UZE7M47](https://search.gleif.org/#/record/2549004XFS844UZE7M47) — Pine Woods Associates, LP | `US-IL` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-18` | `1bd925b0abe1` |
-| `LOW` | [549300C1H3X140H9CD91](https://search.gleif.org/#/record/549300C1H3X140H9CD91) — MARSHALL, GERSTEIN & BORUN LLP | `US-IL` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-18` | `32d6e1012140` |
-| `LOW` | [254900VANPL6RLLX1T55](https://search.gleif.org/#/record/254900VANPL6RLLX1T55) — FIRESTONE JUNCTION LLC | `US-CO` | `ACTIVE` / `ISSUED` | `n/a` | NON_CONSOLIDATING | `2026-12-18` | `250e7c2174e4` |
-| `LOW` | [254900V6ETU44FX76I66](https://search.gleif.org/#/record/254900V6ETU44FX76I66) — LONESTAR SLC I, LLC | `US-DE` | `ACTIVE` / `ISSUED` | `n/a` | NON_CONSOLIDATING | `2026-12-18` | `859d5ffbf66d` |
-| `LOW` | [2549006GT69I597Y9V47](https://search.gleif.org/#/record/2549006GT69I597Y9V47) — RBC BlueBay Credit Opportunities Fund | `US` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-18` | `d24c8e65d90a` |
-| `LOW` | [254900PWM5JN11GPLQ79](https://search.gleif.org/#/record/254900PWM5JN11GPLQ79) — AMLUX ALLISON COURTYARD JV, LLC | `US-DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-18` | `60eb5fffa0a2` |
-| `LOW` | [254900DQJUWEXHOPUM37](https://search.gleif.org/#/record/254900DQJUWEXHOPUM37) — THE RENAISSANCE GROUP LLC | `US-DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-18` | `104789963b51` |
-| `LOW` | [5493008NHO0U1LMM4J32](https://search.gleif.org/#/record/5493008NHO0U1LMM4J32) — BTR SCATTERED SITE OWNER, L.L.C. | `US-DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-18` | `abb7a72c63e7` |
-| `LOW` | [2549006EAP8HY4OTAF38](https://search.gleif.org/#/record/2549006EAP8HY4OTAF38) — MPLD CROSSROADS 55 III, LLC | `US-DE` | `ACTIVE` / `ISSUED` | `n/a` | NON_CONSOLIDATING | `2026-12-18` | `7346b1463b8a` |
-| `LOW` | [254900QB30Q7S5AS9374](https://search.gleif.org/#/record/254900QB30Q7S5AS9374) — Nuveen Ultra Short Municipal Income ETF | `US` | `ACTIVE` / `ISSUED` | `n/a` | NON_CONSOLIDATING | `2026-12-18` | `7750f6ec9da3` |
-| `LOW` | [549300FSPZ7DFM6Y1W71](https://search.gleif.org/#/record/549300FSPZ7DFM6Y1W71) — ANCHOR CENTRE LLC | `US-FL` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-18` | `9c13f08521a3` |
-| `LOW` | [254900F54MGKWO7AUB92](https://search.gleif.org/#/record/254900F54MGKWO7AUB92) — TOWNHOUSE RENTAL VI, L.L.C. | `US-DE` | `ACTIVE` / `ISSUED` | `n/a` | NON_CONSOLIDATING | `2026-12-18` | `47dd7c6616d7` |
+| `HIGH` | [549300O6Z0I6KYMESL47](https://search.gleif.org/#/record/549300O6Z0I6KYMESL47) — AMWEST FUNDING CORP. | `US-CA` | `ACTIVE` / `ISSUED` | `NON_CONFORMING` | NON_CONSOLIDATING | `2026-12-19` | `0ad0265901de` |
+| `HIGH` | [98450051A0Y39A6BA735](https://search.gleif.org/#/record/98450051A0Y39A6BA735) — THE LENDING SPOT | `US-CA` | `ACTIVE` / `LAPSED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-19` | `40b60a6ffcfa` |
+| `HIGH` | [984500FD4W877D76D782](https://search.gleif.org/#/record/984500FD4W877D76D782) — EZRA PROPERTIES LIMITED | `GB` | `ACTIVE` / `LAPSED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-19` | `36622be7955c` |
+| `HIGH` | [9845004AFACDBEA4QD72](https://search.gleif.org/#/record/9845004AFACDBEA4QD72) — Peritum GmbH | `DE` | `ACTIVE` / `LAPSED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-19` | `4af43e7e81c0` |
+| `HIGH` | [984500B5C0406D550E70](https://search.gleif.org/#/record/984500B5C0406D550E70) — FRIAR PROPERTIES LTD | `GB` | `ACTIVE` / `LAPSED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-19` | `9b3ef9cbc17d` |
+| `HIGH` | [984500YCE5BF2F3B7746](https://search.gleif.org/#/record/984500YCE5BF2F3B7746) — ARISTOCRAT SS LTD | `GB` | `ACTIVE` / `LAPSED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-19` | `9fef94c017c3` |
+| `HIGH` | [984500D4AF9E7AA10758](https://search.gleif.org/#/record/984500D4AF9E7AA10758) — Tensor7 GmbH | `DE` | `ACTIVE` / `LAPSED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-19` | `132d9721149f` |
+| `HIGH` | [3912000QH2XZO2YB1Y86](https://search.gleif.org/#/record/3912000QH2XZO2YB1Y86) — Berufsbildungswerk im Oberlinhaus gemeinnützig | `DE` | `ACTIVE` / `LAPSED` | `NON_CONFORMING` | NON_PUBLIC | `2026-12-19` | `1cc443ec02ba` |
+| `HIGH` | [984500D5A9C2E7E1BA85](https://search.gleif.org/#/record/984500D5A9C2E7E1BA85) — Nine Nine Capital Partners LLC | `US-VA` | `ACTIVE` / `LAPSED` | `NON_CONFORMING` | NO_LEI | `2026-12-19` | `f9d739254b76` |
+| `HIGH` | [9845005E8145E5488412](https://search.gleif.org/#/record/9845005E8145E5488412) — FRANCISCO CAPITAL PARTNERS LTD | `GB` | `ACTIVE` / `LAPSED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-19` | `fd66de4e47ca` |
+| `HIGH` | [984500BFCDF1560SA660](https://search.gleif.org/#/record/984500BFCDF1560SA660) — MH-direkt UG (haftungsbeschränkt) | `DE` | `ACTIVE` / `LAPSED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-19` | `0e29bf48f44e` |
+| `HIGH` | [391200HYSSXURPIQTU72](https://search.gleif.org/#/record/391200HYSSXURPIQTU72) — Kräling MEG GmbH & Co. KG | `DE` | `ACTIVE` / `LAPSED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-19` | `b700af9a5cdf` |
+| `HIGH` | [391200Z1ES2UXTYRDB03](https://search.gleif.org/#/record/391200Z1ES2UXTYRDB03) — "Siedlungswerk Baden", Vereinigung von Wohnung | `DE` | `ACTIVE` / `LAPSED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-19` | `61c634a3dae0` |
+| `HIGH` | [984500E4958L5D500945](https://search.gleif.org/#/record/984500E4958L5D500945) — Hospizverein Singen und Hegau e.V. - Förderver | `DE` | `ACTIVE` / `LAPSED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-19` | `ea3c8bb87999` |
+| `HIGH` | [984500ENCFDC812D4B63](https://search.gleif.org/#/record/984500ENCFDC812D4B63) — Th. Christiansen GmbH | `DE` | `ACTIVE` / `LAPSED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-19` | `37110e40056a` |
+| `MEDIUM` | [529900S2M57TKU8VYD45](https://search.gleif.org/#/record/529900S2M57TKU8VYD45) — SWK Stadtwerke Kaiserslautern GmbH | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-19` | `9ed897cb9a90` |
+| `LOW` | [529900IY9EOHFZKX1F56](https://search.gleif.org/#/record/529900IY9EOHFZKX1F56) — Schäfer Elektronik GmbH | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-19` | `e37044bd1c36` |
+| `LOW` | [529900GWA887KKVWPY19](https://search.gleif.org/#/record/529900GWA887KKVWPY19) — temetum GmbH | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-19` | `2618644c08be` |
+| `LOW` | [984500439G47A2C82C81](https://search.gleif.org/#/record/984500439G47A2C82C81) — MAPROP LIMITED | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-19` | `5d72747f5ed5` |
+| `LOW` | [213800CXPXI48351O673](https://search.gleif.org/#/record/213800CXPXI48351O673) — ELIZABETH ANN ROLLER WILL TRUST | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-19` | `400c16b747f5` |
+| `LOW` | [984500D985DDFB6AA853](https://search.gleif.org/#/record/984500D985DDFB6AA853) — NB HUMAN CAPITAL LTD | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-19` | `1edd934b4b67` |
+| `LOW` | [9845004A7A90CO1C4F81](https://search.gleif.org/#/record/9845004A7A90CO1C4F81) — FRASER INVESTMENTS LIMITED | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-19` | `35ef1fdb4a95` |
+| `LOW` | [98450000BA44N1F09T05](https://search.gleif.org/#/record/98450000BA44N1F09T05) — JJ. Klein GmbH | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-19` | `45a9de95910c` |
+| `LOW` | [213800J7C9H48HDHGH70](https://search.gleif.org/#/record/213800J7C9H48HDHGH70) — NEWCASTLE INSULATION SERVICES LTD SSAS | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-19` | `fa34f2d6fc63` |
+| `LOW` | [2138006ZBCLJNP86GI67](https://search.gleif.org/#/record/2138006ZBCLJNP86GI67) — NEUROMINDWORKS LTD | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-19` | `05c175884701` |
+| `LOW` | [213800O38R36J7X9WW96](https://search.gleif.org/#/record/213800O38R36J7X9WW96) — P A HOGAN WILL TRUST | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-19` | `3b315362b07b` |
+| `LOW` | [213800BT94IS8751OE06](https://search.gleif.org/#/record/213800BT94IS8751OE06) — JOHN JAMES HOGAN WILL TRUST | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-19` | `edd6c3fd8a5a` |
+| `LOW` | [984500BD7FFZD3A9B220](https://search.gleif.org/#/record/984500BD7FFZD3A9B220) — W.E.R. - Wert Entwicklungs Regie GmbH | `DE` | `ACTIVE` / `ISSUED` | `n/a` | NATURAL_PERSONS | `2026-12-19` | `cb895931dbf4` |
+| `LOW` | [984500ECDCF3AMWBB278](https://search.gleif.org/#/record/984500ECDCF3AMWBB278) — Saudi Siaj GmbH | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-19` | `b5a9b10f4a06` |
+| `LOW` | [529900ZPA6H0PTPC2I60](https://search.gleif.org/#/record/529900ZPA6H0PTPC2I60) — leet.tec GmbH | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-19` | `21a7b9dfaa1b` |
 
 ## KYB Risk Signal Definitions
 
