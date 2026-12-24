@@ -2,10 +2,10 @@
 
 Automatically refreshed daily at **08:45 UTC** directly from the official **GLEIF v1 JSON:API** (`api.gleif.org/api/v1/lei-records`) — zero API keys, zero HTML scraping.
 
-- **Last Refreshed (UTC)**: `2026-12-23T08:48:08Z`
-- **Tracked Jurisdictions (US/GB/DE/IE/LU/NL) Total Entities**: `1185386`
+- **Last Refreshed (UTC)**: `2026-12-24T08:48:41Z`
+- **Tracked Jurisdictions (US/GB/DE/IE/LU/NL) Total Entities**: `1185744`
 - **Snapshot Coverage**: `30` most recently updated entities
-- **High Risk Priority**: `3` | **Status Alerts (Lapsed/Merged/Retired/Inactive)**: `0` | **Non-Conforming**: `3` | **Ultimate Parent Resolved**: `0`
+- **High Risk Priority**: `9` | **Status Alerts (Lapsed/Merged/Retired/Inactive)**: `1` | **Non-Conforming**: `9` | **Ultimate Parent Resolved**: `1`
 
 > Need custom counterparty LEI watchlists, automated AML/KYB alerts, MCP tools, or Slack/CRM risk routing? Run the hosted Apify Actor: **[https://apify.com/zhengheee/gleif-lei-kyb-diff](https://apify.com/zhengheee/gleif-lei-kyb-diff)**
 
@@ -13,36 +13,36 @@ Automatically refreshed daily at **08:45 UTC** directly from the official **GLEI
 
 | Priority | LEI & Legal Name | Jurisdiction | Entity / Reg Status | Conformity | Ultimate Parent / Exception | Updated | SHA-256 (12) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `HIGH` | [549300MJ0BQ656Y5EP04](https://search.gleif.org/#/record/549300MJ0BQ656Y5EP04) — Plaza Pines Investments, LLC | `US-TX` | `ACTIVE` / `ISSUED` | `NON_CONFORMING` | NATURAL_PERSONS | `2026-12-22` | `2bf780346026` |
-| `HIGH` | [254900NPII2EMCNLU912](https://search.gleif.org/#/record/254900NPII2EMCNLU912) — JOSEPH AVE PARTNERS, LP | `US-TN` | `ACTIVE` / `ISSUED` | `NON_CONFORMING` | NON_CONSOLIDATING | `2026-12-22` | `604b1c7abeda` |
-| `HIGH` | [2549002RGN7UM2X3Y859](https://search.gleif.org/#/record/2549002RGN7UM2X3Y859) — KCA REAL ESTATE, LLC | `US-OH` | `ACTIVE` / `ISSUED` | `NON_CONFORMING` | NON_PUBLIC | `2026-12-22` | `fa05fd5f403d` |
-| `MEDIUM` | [5299002HNCMIUBHOMK35](https://search.gleif.org/#/record/5299002HNCMIUBHOMK35) — LEONI AG | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-22` | `578d45a45956` |
-| `LOW` | [529900LCBA89A2H23L47](https://search.gleif.org/#/record/529900LCBA89A2H23L47) — R + K Musterbuch GmbH Eichsfeld | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-22` | `2005e1f7488f` |
-| `LOW` | [529900KAAXT6G88PX677](https://search.gleif.org/#/record/529900KAAXT6G88PX677) — GETEC heat & power GmbH | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-22` | `d0c6f98e7e94` |
-| `LOW` | [9845005B5D2A3EA14593](https://search.gleif.org/#/record/9845005B5D2A3EA14593) — Seifert Vermögensverwaltung UG (haftungsbeschr | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-22` | `8ecff0737ddb` |
-| `LOW` | [984500O761CB7B800F06](https://search.gleif.org/#/record/984500O761CB7B800F06) — AWB SURVEYORS LTD | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-22` | `98993dd672fd` |
-| `LOW` | [2138009JJLVXD55T2461](https://search.gleif.org/#/record/2138009JJLVXD55T2461) — W1M Strategic Equity Fund | `IE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-22` | `f2ec9adc7d17` |
-| `LOW` | [2138005D1WJLRUZ7P172](https://search.gleif.org/#/record/2138005D1WJLRUZ7P172) — W1M Global Core Bond Fund | `IE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-22` | `80d1812f543a` |
-| `LOW` | [213800UMZM5NPOEASW73](https://search.gleif.org/#/record/213800UMZM5NPOEASW73) — W1M Real Assets Fund | `IE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-22` | `3a619f1a0e2a` |
-| `LOW` | [2138002ZNUAO51RK9L92](https://search.gleif.org/#/record/2138002ZNUAO51RK9L92) — W1M Multi-Asset Income Fund | `IE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-22` | `7b3466661b16` |
-| `LOW` | [254900TIAUWXHUMN0U16](https://search.gleif.org/#/record/254900TIAUWXHUMN0U16) — W1M Multi-Asset Growth Fund (€ Denominated) | `IE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-22` | `e0f73577d844` |
-| `LOW` | [254900PFRC8IV9YW9M02](https://search.gleif.org/#/record/254900PFRC8IV9YW9M02) — W1M MULTI-ASSET GROWTH FUND | `IE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-22` | `ac14927dc4da` |
-| `LOW` | [2549009MXG8LKPV7IR36](https://search.gleif.org/#/record/2549009MXG8LKPV7IR36) — W1M MULTI-ASSET DEFENSIVE FUND | `IE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-22` | `473c8a812d11` |
-| `LOW` | [254900A24ZTDWDLL9O86](https://search.gleif.org/#/record/254900A24ZTDWDLL9O86) — W1M MULTI-ASSET CAUTIOUS FUND | `IE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-22` | `2c51348b7980` |
-| `LOW` | [254900SK94G45NF5PO98](https://search.gleif.org/#/record/254900SK94G45NF5PO98) — W1M MULTI-ASSET BALANCED FUND | `IE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-22` | `2f33550cdd1d` |
-| `LOW` | [213800DX65H2N2KOLJ58](https://search.gleif.org/#/record/213800DX65H2N2KOLJ58) — W1M Global Strategic Bond Fund | `IE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-22` | `a023f88992bb` |
-| `LOW` | [254900Q7NORP8GFCG036](https://search.gleif.org/#/record/254900Q7NORP8GFCG036) — W1M Enhanced Short Duration Bond Fund | `IE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-22` | `c2d356d6024f` |
-| `LOW` | [25490038N6DSJMNFMD38](https://search.gleif.org/#/record/25490038N6DSJMNFMD38) — H0nning Tass0 LLC | `US-WY` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-22` | `be945d1c76cb` |
-| `LOW` | [21380058T519FB4MP695](https://search.gleif.org/#/record/21380058T519FB4MP695) — W1M Absolute Return Fund | `IE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-22` | `647dc5061a36` |
-| `LOW` | [254900TW9LIXOMGJFK42](https://search.gleif.org/#/record/254900TW9LIXOMGJFK42) — Gateway Center Associates | `US-FL` | `ACTIVE` / `ISSUED` | `n/a` | NO_LEI | `2026-12-22` | `a0e5aab9ecc2` |
-| `LOW` | [2549008H2C91SVXQFZ35](https://search.gleif.org/#/record/2549008H2C91SVXQFZ35) — RANSKY TECH LLC | `US-DE` | `ACTIVE` / `ISSUED` | `n/a` | NO_LEI | `2026-12-22` | `70ac205263da` |
-| `LOW` | [254900Q634P4DVDWSZ59](https://search.gleif.org/#/record/254900Q634P4DVDWSZ59) — MRMR, 15, LLC | `US-GA` | `ACTIVE` / `ISSUED` | `n/a` | NON_CONSOLIDATING | `2026-12-22` | `5f14ad76ee21` |
-| `LOW` | [254900GTLVHUVSUVAM35](https://search.gleif.org/#/record/254900GTLVHUVSUVAM35) — 59 MALL DRIVE LLC | `US-NY` | `ACTIVE` / `ISSUED` | `n/a` | NON_CONSOLIDATING | `2026-12-22` | `53af987c2aff` |
-| `LOW` | [254900A8UTSL210PX517](https://search.gleif.org/#/record/254900A8UTSL210PX517) — CELLI REALTY LLC | `US-FL` | `ACTIVE` / `ISSUED` | `n/a` | NON_CONSOLIDATING | `2026-12-22` | `4fa72f916bb9` |
-| `LOW` | [213800X8LUUE1AALCC25](https://search.gleif.org/#/record/213800X8LUUE1AALCC25) — MAGNUM ICC FINANCE B.V. | `NL` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-22` | `e905dfd6e8b7` |
-| `LOW` | [254900A5F4PUMDZXCC68](https://search.gleif.org/#/record/254900A5F4PUMDZXCC68) — 485 Capital Limited | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-22` | `65f2a2d34045` |
-| `LOW` | [2549004N94ZIHOUWJ562](https://search.gleif.org/#/record/2549004N94ZIHOUWJ562) — SAGAMORE PKWY PROPERTIES, LLC | `US-IN` | `ACTIVE` / `ISSUED` | `n/a` | NO_LEI | `2026-12-22` | `9513e49795b1` |
-| `LOW` | [254900A2IAGOH5PAED76](https://search.gleif.org/#/record/254900A2IAGOH5PAED76) — FSRE GREENWOOD, LLC | `US-IN` | `ACTIVE` / `ISSUED` | `n/a` | NO_LEI | `2026-12-22` | `75190850962a` |
+| `HIGH` | [529900W3NTTQEC6LCU97](https://search.gleif.org/#/record/529900W3NTTQEC6LCU97) — Siegboot Hotel und Gastronomie GmbH & Co. KG | `DE` | `ACTIVE` / `ISSUED` | `NON_CONFORMING` | NON_PUBLIC | `2026-12-23` | `5039ca497144` |
+| `HIGH` | [2549003N4WDRDOQAR741](https://search.gleif.org/#/record/2549003N4WDRDOQAR741) — STORAGE UNITS OCOEE OWNER LLC | `US-FL` | `ACTIVE` / `ISSUED` | `NON_CONFORMING` | NO_LEI | `2026-12-23` | `e337f69b6817` |
+| `HIGH` | [213800GHACSJD5PL5J42](https://search.gleif.org/#/record/213800GHACSJD5PL5J42) — STRIPES BIDCO LIMITED | `GB` | `ACTIVE` / `LAPSED` | `NON_CONFORMING` | NO_LEI | `2026-12-23` | `cf9937981b2b` |
+| `HIGH` | [549300FTJ9XZ6TY36Q84](https://search.gleif.org/#/record/549300FTJ9XZ6TY36Q84) — CLEAN ENERGY FUTURE - LORDSTOWN, LLC | `US-DE` | `ACTIVE` / `ISSUED` | `NON_CONFORMING` | NO_KNOWN_PERSON | `2026-12-23` | `bd02332e4e78` |
+| `HIGH` | [5493000R3E1L1VM1V279](https://search.gleif.org/#/record/5493000R3E1L1VM1V279) — EASTERN POWER, LLC | `US-DE` | `ACTIVE` / `ISSUED` | `NON_CONFORMING` | NO_LEI | `2026-12-23` | `ed8cbd871af1` |
+| `HIGH` | [549300Z0YR6RZJ5V9548](https://search.gleif.org/#/record/549300Z0YR6RZJ5V9548) — OHIO POWER PARTNERS, LLC | `US-DE` | `ACTIVE` / `ISSUED` | `NON_CONFORMING` | NO_LEI | `2026-12-23` | `9f3bc61b606d` |
+| `HIGH` | [5493005UXH8RHFJK1B44](https://search.gleif.org/#/record/5493005UXH8RHFJK1B44) — KLEEN ENERGY SYSTEMS, LLC | `US-CT` | `ACTIVE` / `ISSUED` | `NON_CONFORMING` | NON_PUBLIC | `2026-12-23` | `ee9b852f3fb6` |
+| `HIGH` | [549300XFXC0HR2PRBD90](https://search.gleif.org/#/record/549300XFXC0HR2PRBD90) — STEPHENS RANCH WIND ENERGY II, LLC | `US-DE` | `ACTIVE` / `ISSUED` | `NON_CONFORMING` | NO_KNOWN_PERSON | `2026-12-23` | `3e47f07ee4f1` |
+| `HIGH` | [5493008EYXSUGRK3K344](https://search.gleif.org/#/record/5493008EYXSUGRK3K344) — STEPHENS RANCH WIND ENERGY, LLC | `US-DE` | `ACTIVE` / `ISSUED` | `NON_CONFORMING` | NO_KNOWN_PERSON | `2026-12-23` | `d839fb1de5fd` |
+| `MEDIUM` | [254900LW8FCQWXN24R51](https://search.gleif.org/#/record/254900LW8FCQWXN24R51) — ASM AMERICA, INC. | `US-DE` | `ACTIVE` / `ISSUED` | `n/a` | ASM International N.V. | `2026-12-23` | `284be226861e` |
+| `LOW` | [529900TN7Q4AJ5I38B17](https://search.gleif.org/#/record/529900TN7Q4AJ5I38B17) — Verband der Köche Deutschlands | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-23` | `1d999e7df874` |
+| `LOW` | [529900KPYUPPD5MZVC62](https://search.gleif.org/#/record/529900KPYUPPD5MZVC62) — VerTex GmbH Vertriebsgesellschaft für Textil-E | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-23` | `8d6030afdbcf` |
+| `LOW` | [529900H39F43SYE7L192](https://search.gleif.org/#/record/529900H39F43SYE7L192) — Douro Cruiser Schifffahrtsgesellschaft mbH & C | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-23` | `25a722cd2344` |
+| `LOW` | [254900MC9TQVXW7VKK02](https://search.gleif.org/#/record/254900MC9TQVXW7VKK02) — Saxet Capital Properties Stonedyke, LLC | `US-TX` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-23` | `6b9e047755b5` |
+| `LOW` | [UUQGK5NQWEPXWVCSCV15](https://search.gleif.org/#/record/UUQGK5NQWEPXWVCSCV15) — Goldman Sachs Enhanced Income Fund | `US-DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-23` | `d9adbbb3fb1f` |
+| `LOW` | [LY03WWZZ885PZ7XM7X15](https://search.gleif.org/#/record/LY03WWZZ885PZ7XM7X15) — Goldman Sachs Government Income Fund | `US-DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-23` | `b4f70bd08acf` |
+| `LOW` | [P4KIMMQVHXQQY4ZVYE90](https://search.gleif.org/#/record/P4KIMMQVHXQQY4ZVYE90) — Goldman Sachs Investment Grade Credit Fund | `US-DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-23` | `81915ca8e978` |
+| `LOW` | [K5ZYN8ZUQE8S5OUPBU26](https://search.gleif.org/#/record/K5ZYN8ZUQE8S5OUPBU26) — Goldman Sachs Bond Fund | `US-DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-23` | `36f0c4df820c` |
+| `LOW` | [N4WK70TBFH7DTTPR0J23](https://search.gleif.org/#/record/N4WK70TBFH7DTTPR0J23) — Goldman Sachs Short Duration Government Fund | `US-DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-23` | `8a270893078c` |
+| `LOW` | [984500DE3FCB79B52D41](https://search.gleif.org/#/record/984500DE3FCB79B52D41) — S&B FILTERS, INC. | `US-CA` | `ACTIVE` / `ISSUED` | `n/a` | NATURAL_PERSONS | `2026-12-23` | `773fe55bdced` |
+| `LOW` | [25490012DA1RFMYFWS10](https://search.gleif.org/#/record/25490012DA1RFMYFWS10) — PORTLANDLORDS LLC | `US-FL` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-23` | `5ab0948d4f52` |
+| `LOW` | [2549005KT56CRYVI7A53](https://search.gleif.org/#/record/2549005KT56CRYVI7A53) — PACE REALTY, L.L.C. | `US-NJ` | `ACTIVE` / `ISSUED` | `n/a` | NATURAL_PERSONS | `2026-12-23` | `9efecf966e68` |
+| `LOW` | [9845003BB06F987QET36](https://search.gleif.org/#/record/9845003BB06F987QET36) — The Kenneth Head Will Trust | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-23` | `26ed5b9e3f93` |
+| `LOW` | [254900D2AV77TX36OK21](https://search.gleif.org/#/record/254900D2AV77TX36OK21) — SOUTHSIDE PIZZA, INC. | `US-CA` | `ACTIVE` / `ISSUED` | `n/a` | NATURAL_PERSONS | `2026-12-23` | `f4ff8488713a` |
+| `LOW` | [254900XZAUSH5DYU4374](https://search.gleif.org/#/record/254900XZAUSH5DYU4374) — Monadnock Mills, LLC | `US-NH` | `ACTIVE` / `ISSUED` | `n/a` | NON_CONSOLIDATING | `2026-12-23` | `08bd672c7abf` |
+| `LOW` | [254900IJSVE90MIO1943](https://search.gleif.org/#/record/254900IJSVE90MIO1943) — PACIFIC LAND DEVELOPMENT VENTURE, L.P. | `US-CA` | `ACTIVE` / `ISSUED` | `n/a` | NON_CONSOLIDATING | `2026-12-23` | `7383959cf710` |
+| `LOW` | [254900F7HYM09NHUGD05](https://search.gleif.org/#/record/254900F7HYM09NHUGD05) — JACQUES FINANCIAL, LLC | `US-MD` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-23` | `7060f23270a2` |
+| `LOW` | [254900508N5NLUZ4J465](https://search.gleif.org/#/record/254900508N5NLUZ4J465) — FORETRAVEL, INC. | `US-TX` | `ACTIVE` / `ISSUED` | `n/a` | NATURAL_PERSONS | `2026-12-23` | `98dba91ad2f0` |
+| `LOW` | [254900SEDCB8UOCY3H07](https://search.gleif.org/#/record/254900SEDCB8UOCY3H07) — WYE TRADE LLC | `US-WY` | `ACTIVE` / `ISSUED` | `n/a` | NATURAL_PERSONS | `2026-12-23` | `430cb2324adf` |
+| `LOW` | [25490066ME3C3HHFZE87](https://search.gleif.org/#/record/25490066ME3C3HHFZE87) — Americraft Investments Limited | `GB` | `ACTIVE` / `ISSUED` | `n/a` | NO_LEI | `2026-12-23` | `3fd53bdb458f` |
 
 ## KYB Risk Signal Definitions
 
