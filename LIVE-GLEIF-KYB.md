@@ -2,10 +2,10 @@
 
 Automatically refreshed daily at **08:45 UTC** directly from the official **GLEIF v1 JSON:API** (`api.gleif.org/api/v1/lei-records`) — zero API keys, zero HTML scraping.
 
-- **Last Refreshed (UTC)**: `2026-12-27T08:48:21Z`
-- **Tracked Jurisdictions (US/GB/DE/IE/LU/NL) Total Entities**: `1185932`
+- **Last Refreshed (UTC)**: `2026-12-28T08:48:35Z`
+- **Tracked Jurisdictions (US/GB/DE/IE/LU/NL) Total Entities**: `1185938`
 - **Snapshot Coverage**: `30` most recently updated entities
-- **High Risk Priority**: `12` | **Status Alerts (Lapsed/Merged/Retired/Inactive)**: `10` | **Non-Conforming**: `2` | **Ultimate Parent Resolved**: `1`
+- **High Risk Priority**: `8` | **Status Alerts (Lapsed/Merged/Retired/Inactive)**: `8` | **Non-Conforming**: `0` | **Ultimate Parent Resolved**: `1`
 
 > Need custom counterparty LEI watchlists, automated AML/KYB alerts, MCP tools, or Slack/CRM risk routing? Run the hosted Apify Actor: **[https://apify.com/zhengheee/gleif-lei-kyb-diff](https://apify.com/zhengheee/gleif-lei-kyb-diff)**
 
@@ -13,36 +13,36 @@ Automatically refreshed daily at **08:45 UTC** directly from the official **GLEI
 
 | Priority | LEI & Legal Name | Jurisdiction | Entity / Reg Status | Conformity | Ultimate Parent / Exception | Updated | SHA-256 (12) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `HIGH` | [5299007REMI4TU5FCF91](https://search.gleif.org/#/record/5299007REMI4TU5FCF91) — Albert Mühlschlegel GmbH & Co. KG | `DE` | `ACTIVE` / `ISSUED` | `NON_CONFORMING` | NON_PUBLIC | `2026-12-26` | `627462a6183f` |
-| `HIGH` | [549300E86RB6YCTMRM83](https://search.gleif.org/#/record/549300E86RB6YCTMRM83) — PERRIGO FINANCE UNLIMITED COMPANY | `IE` | `ACTIVE` / `ISSUED` | `NON_CONFORMING` | PERRIGO COMPANY PUBLIC LIMITED COMPA | `2026-12-26` | `02885a661714` |
-| `HIGH` | [894500YS9D76WW9C3B23](https://search.gleif.org/#/record/894500YS9D76WW9C3B23) — ZEINIEZ LTD | `GB` | `ACTIVE` / `LAPSED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-26` | `a8465dbe05f0` |
-| `HIGH` | [894500YOKC0RLCC8DZ07](https://search.gleif.org/#/record/894500YOKC0RLCC8DZ07) — Nova Investments | `NL` | `ACTIVE` / `LAPSED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-26` | `917d80d27ef9` |
-| `HIGH` | [89450084E435AX5V1Y88](https://search.gleif.org/#/record/89450084E435AX5V1Y88) — CERBERUS DIGITAL LIMITED | `GB` | `ACTIVE` / `LAPSED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-26` | `c7596fdb2aaf` |
-| `HIGH` | [9845007ABE9EABD4QC69](https://search.gleif.org/#/record/9845007ABE9EABD4QC69) — Tracon B.V. | `NL` | `ACTIVE` / `LAPSED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-26` | `694bf7ce4554` |
-| `HIGH` | [875500MTSWZ0QXASI094](https://search.gleif.org/#/record/875500MTSWZ0QXASI094) — KMFQ Consulting GmbH | `DE` | `ACTIVE` / `LAPSED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-26` | `22081d59b594` |
-| `HIGH` | [875500XSZ8FCY63K8598](https://search.gleif.org/#/record/875500XSZ8FCY63K8598) — Schwarzer Reise- und Verkehrsbüro GmbH | `DE` | `ACTIVE` / `LAPSED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-26` | `9bb2a621528e` |
-| `HIGH` | [8755002NTZFBXUZU8L44](https://search.gleif.org/#/record/8755002NTZFBXUZU8L44) — Milk & Sons GmbH | `DE` | `ACTIVE` / `LAPSED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-26` | `a17af639c5aa` |
-| `HIGH` | [967600A6FSHU96JB1C72](https://search.gleif.org/#/record/967600A6FSHU96JB1C72) — Wirtz Werbeagentur GmbH | `DE` | `ACTIVE` / `LAPSED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-26` | `59a034730d71` |
-| `HIGH` | [967600YDBMVJ87HMFB24](https://search.gleif.org/#/record/967600YDBMVJ87HMFB24) — Kunze Daten- und Energietechnik GmbH | `DE` | `ACTIVE` / `LAPSED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-26` | `f00a3f488b87` |
-| `HIGH` | [967600FF92P5WGUI3E10](https://search.gleif.org/#/record/967600FF92P5WGUI3E10) — Dr. Hans Günther + Dr. Rita Herfort Stiftung | `DE` | `ACTIVE` / `LAPSED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-26` | `f069bd272ada` |
-| `LOW` | [529900JDABLAVRDOUB68](https://search.gleif.org/#/record/529900JDABLAVRDOUB68) — HHW Hans Hilpert Werbemittel Handels-GmbH & Co | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-26` | `da816e07c48a` |
-| `LOW` | [5299006PXKHA3FJ0T549](https://search.gleif.org/#/record/5299006PXKHA3FJ0T549) — Hans Brölhorst GmbH & Co. KG | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-26` | `39d36eb9c3dc` |
-| `LOW` | [9845005AD2F8A38E4F46](https://search.gleif.org/#/record/9845005AD2F8A38E4F46) — PRIMA CASTLE LIMITED | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-26` | `ed318c673c36` |
-| `LOW` | [98450069BE743DA3DF44](https://search.gleif.org/#/record/98450069BE743DA3DF44) — Leonard Lewis 2019 Settlement | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-26` | `b2122623dd02` |
-| `LOW` | [984500C974F07FBA6E92](https://search.gleif.org/#/record/984500C974F07FBA6E92) — G & R Müller Vermietungs GdbR | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-26` | `bf4b9794c94b` |
-| `LOW` | [875500BEZ8I0W6VQ9O42](https://search.gleif.org/#/record/875500BEZ8I0W6VQ9O42) — DON'S Menshop Herrenbekleidung Gesellschaft mi | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-26` | `454be83139c4` |
-| `LOW` | [213800GSK6TNM35RSD52](https://search.gleif.org/#/record/213800GSK6TNM35RSD52) — THE JOHN COOK NO1 SETTLEMENT 2014 | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-26` | `8967759a9b99` |
-| `LOW` | [391200E8CBJ10EOWGQ31](https://search.gleif.org/#/record/391200E8CBJ10EOWGQ31) — Bürgerwindpark Obere Arlau GmbH & Co. KG | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-26` | `2b4df81df9cd` |
-| `LOW` | [213800LKAEISVH6SOI51](https://search.gleif.org/#/record/213800LKAEISVH6SOI51) — MARGARET MARY HERBERT WILL TRUST | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-26` | `79e8719416f4` |
-| `LOW` | [98450029M61FEB646753](https://search.gleif.org/#/record/98450029M61FEB646753) — The Yalden Family Discretionary Trust | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-26` | `69a912b549ee` |
-| `LOW` | [98450076B9H148036002](https://search.gleif.org/#/record/98450076B9H148036002) — NEW FOREST WEALTH MANAGEMENT LIMITED | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-26` | `2f2abe68b059` |
-| `LOW` | [98450005481DF9EEBF49](https://search.gleif.org/#/record/98450005481DF9EEBF49) — FIVE STAR FACILITY SERVICES LTD | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-26` | `51d59c8de8ee` |
-| `LOW` | [529900NKDNXEPGH0JA21](https://search.gleif.org/#/record/529900NKDNXEPGH0JA21) — Bilingual Primary School Property Management G | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-26` | `cea36be4427c` |
-| `LOW` | [529900KGNW1B0FF1F188](https://search.gleif.org/#/record/529900KGNW1B0FF1F188) — LIV GmbH | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-26` | `129d53f7fe25` |
-| `LOW` | [529900IECZQO1QLPMJ92](https://search.gleif.org/#/record/529900IECZQO1QLPMJ92) — Dexter Management S.à r.l. | `LU` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-26` | `d41f591f8208` |
-| `LOW` | [529900EB14KOIIX9RD09](https://search.gleif.org/#/record/529900EB14KOIIX9RD09) — Luna Fund Management S.à r.l. | `LU` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-26` | `37cbdbafcabd` |
-| `LOW` | [213800X2KEYTG1OWJ737](https://search.gleif.org/#/record/213800X2KEYTG1OWJ737) — DAVIS AGRI BUILD LIMITED | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-26` | `ba2674e61790` |
-| `LOW` | [984500J6DA6D945DA490](https://search.gleif.org/#/record/984500J6DA6D945DA490) — HSM - Rent GmbH | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-26` | `d8e0ceaf3359` |
+| `HIGH` | [222100C4QDKNZDH8DL74](https://search.gleif.org/#/record/222100C4QDKNZDH8DL74) — BROCADE COMPANY INC. | `LU` | `ACTIVE` / `LAPSED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-27` | `b9883f6a00e2` |
+| `HIGH` | [2549009GPLXDB9H8DQ51](https://search.gleif.org/#/record/2549009GPLXDB9H8DQ51) — NOTRIA LIMITED | `GB` | `ACTIVE` / `LAPSED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-27` | `ab6434921985` |
+| `HIGH` | [984500D76A82C356FA63](https://search.gleif.org/#/record/984500D76A82C356FA63) — HB WEALTH GROUP LTD | `GB` | `ACTIVE` / `LAPSED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-27` | `b0f2c18cd43b` |
+| `HIGH` | [984500EB55EDE70BFC40](https://search.gleif.org/#/record/984500EB55EDE70BFC40) — Philipbar Analytics LLC | `US-CO` | `ACTIVE` / `LAPSED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-27` | `e0547851265d` |
+| `HIGH` | [391200NWNHWBXOYHVM11](https://search.gleif.org/#/record/391200NWNHWBXOYHVM11) — Beutel-Launer Stiftung | `DE` | `ACTIVE` / `LAPSED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-27` | `50e626020ad5` |
+| `HIGH` | [549300EGBBQ6APQM4U24](https://search.gleif.org/#/record/549300EGBBQ6APQM4U24) — ITALIAN SHOEMAKERS, INC. | `US-FL` | `ACTIVE` / `LAPSED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-27` | `27c8900b0021` |
+| `HIGH` | [8945003P0RKJRJ2R9087](https://search.gleif.org/#/record/8945003P0RKJRJ2R9087) — Trans-Immo UG | `DE` | `ACTIVE` / `LAPSED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-27` | `5848780815c2` |
+| `HIGH` | [894500LGS9F14O2ZYL53](https://search.gleif.org/#/record/894500LGS9F14O2ZYL53) — Engineered4Solutions UG (haftungsbeschränkt) | `DE` | `ACTIVE` / `LAPSED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-27` | `ee35124ceb1c` |
+| `MEDIUM` | [391200UYGK82Y00KRP05](https://search.gleif.org/#/record/391200UYGK82Y00KRP05) — timeproof gmbh | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | Deutsches Mikrofilminstitut für medi | `2026-12-27` | `e2be12231bba` |
+| `LOW` | [5299008YCSYN88MYFQ86](https://search.gleif.org/#/record/5299008YCSYN88MYFQ86) — LEP Erneuerbare Energie GmbH & Co. KG | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-27` | `444806a20357` |
+| `LOW` | [529900OM13KPETWHCE52](https://search.gleif.org/#/record/529900OM13KPETWHCE52) — "Wolfgang Lemke GmbH" | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-27` | `a70b8e14c736` |
+| `LOW` | [5299006UFS8X6N55N013](https://search.gleif.org/#/record/5299006UFS8X6N55N013) — NAGASE (EUROPA) GmbH | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-27` | `41c5e53db734` |
+| `LOW` | [529900H09QFCONG06B11](https://search.gleif.org/#/record/529900H09QFCONG06B11) — GREENLIFE VALUE GmbH | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-27` | `7ed20a3d7018` |
+| `LOW` | [52990004LRO1YF7RJK28](https://search.gleif.org/#/record/52990004LRO1YF7RJK28) — SAR Elektronic GmbH | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-27` | `83c63e8bd808` |
+| `LOW` | [213800SC42YTMLLP2197](https://search.gleif.org/#/record/213800SC42YTMLLP2197) — THE ROLLER FAMILY 2020 DISCRETIONARY TRUST | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-27` | `0e1b98b6dd87` |
+| `LOW` | [984500C052B04Y6ELD41](https://search.gleif.org/#/record/984500C052B04Y6ELD41) — J&M HOLMES (IW) LIMITED | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-27` | `8f74b509be4a` |
+| `LOW` | [984500957F1E89S1A764](https://search.gleif.org/#/record/984500957F1E89S1A764) — The East Family Discretionary Settlement 2024 | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-27` | `402fd1d63d15` |
+| `LOW` | [9845009FCAB4A8037F94](https://search.gleif.org/#/record/9845009FCAB4A8037F94) — DE GERMIGNEY LTD | `GB` | `ACTIVE` / `ISSUED` | `n/a` | NATURAL_PERSONS | `2026-12-27` | `134dc9c32ec1` |
+| `LOW` | [98450099BEF38B0FE559](https://search.gleif.org/#/record/98450099BEF38B0FE559) — MAGNOLIA PROPERTY SERVICES LIMITED | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-27` | `afb0d8048382` |
+| `LOW` | [98450071481D13C96176](https://search.gleif.org/#/record/98450071481D13C96176) — JURASSIC INDEPENDENT TRADING LTD | `GB` | `ACTIVE` / `ISSUED` | `n/a` | NATURAL_PERSONS | `2026-12-27` | `05138a0a706d` |
+| `LOW` | [98450055QCBC1BAECB94](https://search.gleif.org/#/record/98450055QCBC1BAECB94) — Glos A Trust | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-27` | `5b95e4ad9bb1` |
+| `LOW` | [984500D87A7E894ASC53](https://search.gleif.org/#/record/984500D87A7E894ASC53) — 24 FIFTEEN LTD | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-27` | `4af503430631` |
+| `LOW` | [9845001D388AE1B49153](https://search.gleif.org/#/record/9845001D388AE1B49153) — Libra Intuitive Solutions GmbH | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-27` | `6a3d28fa57ca` |
+| `LOW` | [984500E1D1N0B8EC5764](https://search.gleif.org/#/record/984500E1D1N0B8EC5764) — GST SMILES LIMITED | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-27` | `f66b5d94e5ae` |
+| `LOW` | [984500DCED554EAFEF48](https://search.gleif.org/#/record/984500DCED554EAFEF48) — The Thomas Walpole Trust | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-27` | `bf4d7600f777` |
+| `LOW` | [984500BE957C372A5645](https://search.gleif.org/#/record/984500BE957C372A5645) — GD CAPITAL INVESTMENTS LTD | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-27` | `967aea872b85` |
+| `LOW` | [391200EVF0NHNJUAXY33](https://search.gleif.org/#/record/391200EVF0NHNJUAXY33) — Irmgard und Klaus Doetsch Stiftung | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-27` | `97d4626a32ae` |
+| `LOW` | [391200DDKVZN29GNHO75](https://search.gleif.org/#/record/391200DDKVZN29GNHO75) — Antonie Dobersch-Stiftung | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-27` | `5c4e7580f1b0` |
+| `LOW` | [391200SDR33NM6XCMW05](https://search.gleif.org/#/record/391200SDR33NM6XCMW05) — Helga und Bernhard Dietzel-Stiftung | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-27` | `a313a64d86cc` |
+| `LOW` | [391200TOKPSSGHHR3J72](https://search.gleif.org/#/record/391200TOKPSSGHHR3J72) — Maria-Derks-Stiftung | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-27` | `0d8180f5df45` |
 
 ## KYB Risk Signal Definitions
 
