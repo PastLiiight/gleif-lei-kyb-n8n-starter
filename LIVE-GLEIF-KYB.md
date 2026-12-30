@@ -2,10 +2,10 @@
 
 Automatically refreshed daily at **08:45 UTC** directly from the official **GLEIF v1 JSON:API** (`api.gleif.org/api/v1/lei-records`) — zero API keys, zero HTML scraping.
 
-- **Last Refreshed (UTC)**: `2026-12-29T08:48:30Z`
-- **Tracked Jurisdictions (US/GB/DE/IE/LU/NL) Total Entities**: `1186223`
+- **Last Refreshed (UTC)**: `2026-12-30T08:48:23Z`
+- **Tracked Jurisdictions (US/GB/DE/IE/LU/NL) Total Entities**: `1186527`
 - **Snapshot Coverage**: `30` most recently updated entities
-- **High Risk Priority**: `5` | **Status Alerts (Lapsed/Merged/Retired/Inactive)**: `5` | **Non-Conforming**: `4` | **Ultimate Parent Resolved**: `0`
+- **High Risk Priority**: `6` | **Status Alerts (Lapsed/Merged/Retired/Inactive)**: `2` | **Non-Conforming**: `3` | **Ultimate Parent Resolved**: `4`
 
 > Need custom counterparty LEI watchlists, automated AML/KYB alerts, MCP tools, or Slack/CRM risk routing? Run the hosted Apify Actor: **[https://apify.com/zhengheee/gleif-lei-kyb-diff](https://apify.com/zhengheee/gleif-lei-kyb-diff)**
 
@@ -13,36 +13,36 @@ Automatically refreshed daily at **08:45 UTC** directly from the official **GLEI
 
 | Priority | LEI & Legal Name | Jurisdiction | Entity / Reg Status | Conformity | Ultimate Parent / Exception | Updated | SHA-256 (12) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `HIGH` | [2138005AK5GGI1ULYH05](https://search.gleif.org/#/record/2138005AK5GGI1ULYH05) — Finext Pure Alpha Absolute Return Fund of Fund | `LU` | `ACTIVE` / `LAPSED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-28` | `9088c03910bd` |
-| `HIGH` | [549300NEXLHBCIS77179](https://search.gleif.org/#/record/549300NEXLHBCIS77179) — THOMAS MORE/HEMMER V, LTD. | `US-KY` | `INACTIVE` / `RETIRED` | `NON_CONFORMING` | NO_KNOWN_PERSON | `2026-12-28` | `f4d9cbf34941` |
-| `HIGH` | [254900WT434MPZ54W264](https://search.gleif.org/#/record/254900WT434MPZ54W264) — AEREOS REALTY LLC | `US-FL` | `INACTIVE` / `RETIRED` | `NON_CONFORMING` | NO_LEI | `2026-12-28` | `e1e63152f728` |
-| `HIGH` | [549300S5K250D1FFJZ13](https://search.gleif.org/#/record/549300S5K250D1FFJZ13) — NORTH IDA INVESTMENTS, LLC | `US-IA` | `INACTIVE` / `RETIRED` | `NON_CONFORMING` | NON_CONSOLIDATING | `2026-12-28` | `5212d7245b9a` |
-| `HIGH` | [254900TY0INICOQ7OA90](https://search.gleif.org/#/record/254900TY0INICOQ7OA90) — INTERNATIONAL CREDIT CONSULT LLC | `US-KY` | `INACTIVE` / `RETIRED` | `NON_CONFORMING` | NO_LEI | `2026-12-28` | `5113024da161` |
-| `LOW` | [529900OPWXH7PE574C85](https://search.gleif.org/#/record/529900OPWXH7PE574C85) — Esperanza Management GmbH | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-28` | `a5240cc5567e` |
-| `LOW` | [254900YWJV8R7A278345](https://search.gleif.org/#/record/254900YWJV8R7A278345) — A. Rahm Invest UG (Haftungsbeschränkt) | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-28` | `7a8890d69b5f` |
-| `LOW` | [254900G4WGMGQCV5YT31](https://search.gleif.org/#/record/254900G4WGMGQCV5YT31) — European Credit Fund | `LU` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-28` | `bacf115fcaef` |
-| `LOW` | [254900KG3DK5FNTNLV66](https://search.gleif.org/#/record/254900KG3DK5FNTNLV66) — Oaktree (Lux.) III | `LU` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-28` | `56e3f83b3846` |
-| `LOW` | [254900FN2IKPRW0YWZ52](https://search.gleif.org/#/record/254900FN2IKPRW0YWZ52) — Beukenhof I Almelo B.V. | `NL` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-28` | `84447af6c1c6` |
-| `LOW` | [254900F41N9UAVJVFA98](https://search.gleif.org/#/record/254900F41N9UAVJVFA98) — OCM SSF III APOLLO CTB, LLC | `US-DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-28` | `754a9b3ad18c` |
-| `LOW` | [254900ZGXHABRMUSW372](https://search.gleif.org/#/record/254900ZGXHABRMUSW372) — RP Lucky GmbH | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-28` | `8e3f28bf26e4` |
-| `LOW` | [549300BXO6JHN8LP3244](https://search.gleif.org/#/record/549300BXO6JHN8LP3244) — AMERICAN CENTURY TARGET MATURITIES TRUST | `US` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-28` | `b24f7e53f167` |
-| `LOW` | [549300RZJCDU6SCEXC76](https://search.gleif.org/#/record/549300RZJCDU6SCEXC76) — American Century Mid Cap Growth Insights ETF | `US` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-28` | `796b3f7a2d24` |
-| `LOW` | [MCQYET1UED8MSWJ5BQ69](https://search.gleif.org/#/record/MCQYET1UED8MSWJ5BQ69) — FOCUSED GLOBAL GROWTH FUND | `US` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-28` | `abbb443ace4e` |
-| `LOW` | [549300UBLSOP9N9ZQG63](https://search.gleif.org/#/record/549300UBLSOP9N9ZQG63) — ONE CHOICE BLEND+ 2060 PORTFOLIO | `US` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-28` | `a11b2525ecb7` |
-| `LOW` | [549300QAEZZA6L8PM529](https://search.gleif.org/#/record/549300QAEZZA6L8PM529) — American Century Investments (EU) GmbH | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-28` | `04b193713a0d` |
-| `LOW` | [54930063IC38FMYRIK43](https://search.gleif.org/#/record/54930063IC38FMYRIK43) — ONE CHOICE BLEND+ 2035 PORTFOLIO | `US` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-28` | `71755dcab708` |
-| `LOW` | [549300Y9BJP34J4CQB82](https://search.gleif.org/#/record/549300Y9BJP34J4CQB82) — ONE CHOICE BLEND+ 2030 PORTFOLIO | `US` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-28` | `e720a44f7c90` |
-| `LOW` | [549300QZXI44OOTBJE66](https://search.gleif.org/#/record/549300QZXI44OOTBJE66) — AMERICAN CENTURY INTERNATIONAL BOND FUNDS | `US` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-28` | `2a5398da51e0` |
-| `LOW` | [EJWSPPM3JS2TXIBHG537](https://search.gleif.org/#/record/EJWSPPM3JS2TXIBHG537) — MID CAP VALUE FUND | `US` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-28` | `1c756b474bd1` |
-| `LOW` | [549300RGSU9J1L1HFF90](https://search.gleif.org/#/record/549300RGSU9J1L1HFF90) — AMERICAN CENTURY INVESTMENT TRUST | `US` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-28` | `a450f4316b24` |
-| `LOW` | [5493003P57QV5836HZ86](https://search.gleif.org/#/record/5493003P57QV5836HZ86) — ONE CHOICE BLEND+ 2045 PORTFOLIO | `US` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-28` | `5fe0c07cbc1f` |
-| `LOW` | [54930088MN3MO0JEBJ32](https://search.gleif.org/#/record/54930088MN3MO0JEBJ32) — ONE CHOICE BLEND+ 2055 PORTFOLIO | `US` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-28` | `595d45fce669` |
-| `LOW` | [549300WXYCDMCF1O6524](https://search.gleif.org/#/record/549300WXYCDMCF1O6524) — American Century Focused Large Cap Value ETF | `US` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-28` | `96ceddb8ce70` |
-| `LOW` | [549300D8ZF55QG3WL798](https://search.gleif.org/#/record/549300D8ZF55QG3WL798) — ONE CHOICE BLEND+ 2025 PORTFOLIO | `US` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-28` | `3000001d1947` |
-| `LOW` | [549300YLK6BD32NIMK37](https://search.gleif.org/#/record/549300YLK6BD32NIMK37) — ONE CHOICE BLEND+ 2065 PORTFOLIO | `US` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-28` | `57ef9b6ff721` |
-| `LOW` | [549300MMFMEOSJ07O081](https://search.gleif.org/#/record/549300MMFMEOSJ07O081) — American Century Focused Dynamic Growth ETF | `US` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-28` | `bbf7a3f31d99` |
-| `LOW` | [7LZ11X0DBKRGZOH79D51](https://search.gleif.org/#/record/7LZ11X0DBKRGZOH79D51) — FOCUSED DYNAMIC GROWTH FUND | `US` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-28` | `a3b143859ef1` |
-| `LOW` | [2KL7508FEL433VLKAH75](https://search.gleif.org/#/record/2KL7508FEL433VLKAH75) — GLOBAL GOLD FUND | `US` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-28` | `cd2ab93d392c` |
+| `HIGH` | [54930098NGNU8PNSRM28](https://search.gleif.org/#/record/54930098NGNU8PNSRM28) — AEGON Treasury Investments B.V. | `NL` | `INACTIVE` / `RETIRED` | `CONFORMING` | n/a | `2026-12-29` | `e5e406326599` |
+| `HIGH` | [549300E3UYOTJMZW8G09](https://search.gleif.org/#/record/549300E3UYOTJMZW8G09) — LEI SMART LLC | `US-NY` | `INACTIVE` / `RETIRED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-29` | `c5af82339e91` |
+| `HIGH` | [254900E8SFNM64X0JQ70](https://search.gleif.org/#/record/254900E8SFNM64X0JQ70) — BRAVO RESIDENTIAL FUNDING TRUST 2025-CES3 | `US-DE` | `ACTIVE` / `ISSUED` | `NON_CONFORMING` | PMIT II LLC | `2026-12-29` | `07cf0325ee82` |
+| `HIGH` | [254900V6AL1TXHSX0D26](https://search.gleif.org/#/record/254900V6AL1TXHSX0D26) — CRM SERIES SELLER 2027, LLC - SERIES G. | `US-DE` | `ACTIVE` / `ISSUED` | `n/a` | NON_PUBLIC | `2026-12-29` | `8fc5faa9cb65` |
+| `HIGH` | [254900QUKN0IZ6XQZY33](https://search.gleif.org/#/record/254900QUKN0IZ6XQZY33) — First Security Bank | `US-IL` | `ACTIVE` / `ISSUED` | `NON_CONFORMING` | NO_LEI | `2026-12-29` | `044718aa985d` |
+| `HIGH` | [2549003U8GILME8BKZ88](https://search.gleif.org/#/record/2549003U8GILME8BKZ88) — 10400 E 102nd Avenue, LLC | `US-CO` | `ACTIVE` / `ISSUED` | `NON_CONFORMING` | NO_LEI | `2026-12-29` | `57111a99cec8` |
+| `MEDIUM` | [549300XE2UYV66YVRE67](https://search.gleif.org/#/record/549300XE2UYV66YVRE67) — AMERICAN FAMILY LIFE ASSURANCE COMPANY OF COLU | `US` | `ACTIVE` / `ISSUED` | `CONFORMING` | AFLAC INCORPORATED | `2026-12-29` | `319a3897f690` |
+| `MEDIUM` | [F88SLSBEMHN5FUSNRO91](https://search.gleif.org/#/record/F88SLSBEMHN5FUSNRO91) — UBS ASSET MANAGEMENT (AMERICAS) LLC | `US-DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | UBS Group AG | `2026-12-29` | `b72945ab31a6` |
+| `MEDIUM` | [21380093CV7YXMI73Q33](https://search.gleif.org/#/record/21380093CV7YXMI73Q33) — APOLLO NOMINEES LTD. | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | UBS Group AG | `2026-12-29` | `c6e0dc180fa6` |
+| `LOW` | [254900UFT2EHFQ80KU44](https://search.gleif.org/#/record/254900UFT2EHFQ80KU44) — MBLW LIMITED | `GB` | `ACTIVE` / `ISSUED` | `n/a` | NON_CONSOLIDATING | `2026-12-29` | `6521eeea9695` |
+| `LOW` | [213800UC4O7O8RO1DF78](https://search.gleif.org/#/record/213800UC4O7O8RO1DF78) — The Isabella Maclure (NWM) 2005 Discretionary  | `GB` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-29` | `b2d59046c8fb` |
+| `LOW` | [254900GVTRTTG9TKIH23](https://search.gleif.org/#/record/254900GVTRTTG9TKIH23) — Lincoln Meadow Lands, LLC | `US-PA` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-29` | `8ab73f0fbedc` |
+| `LOW` | [54930079XVIVTIUBVH85](https://search.gleif.org/#/record/54930079XVIVTIUBVH85) — THE SNYDER FC COMMERCIAL PROPERTIES, LLC | `US-VT` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-29` | `8f0eb1564262` |
+| `LOW` | [54930016Y7ZZ7EEV3Q92](https://search.gleif.org/#/record/54930016Y7ZZ7EEV3Q92) — INDEPENDENCE MINERALS L.P. | `US-DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-29` | `a00e7234a103` |
+| `LOW` | [549300D5WZYDJFZQJ463](https://search.gleif.org/#/record/549300D5WZYDJFZQJ463) — UNITED CONSUMERS CREDIT UNION | `US` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-29` | `a5975fce898b` |
+| `LOW` | [549300GKVXFILL7MEL82](https://search.gleif.org/#/record/549300GKVXFILL7MEL82) — SAVELLO U.S.A. INCORPORATED | `US-PA` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-29` | `6f9ca1e6bb31` |
+| `LOW` | [549300K0RIXE2VZ4ND27](https://search.gleif.org/#/record/549300K0RIXE2VZ4ND27) — KRE SENTIO MASTER OPCO 1 LLC | `US-DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-29` | `4271bcd9c4b5` |
+| `LOW` | [529900OADAMIOCBET169](https://search.gleif.org/#/record/529900OADAMIOCBET169) — HMV Capital UG (haftungsbeschränkt) | `DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-29` | `0720b83395ed` |
+| `LOW` | [549300CE3C9QETCOG531](https://search.gleif.org/#/record/549300CE3C9QETCOG531) — PLUTUS GP LLC | `US-DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-29` | `1a38c7d088bd` |
+| `LOW` | [254900VC85ZXKJPD1I21](https://search.gleif.org/#/record/254900VC85ZXKJPD1I21) — MFS Blended Research Equity Income ETF | `US` | `ACTIVE` / `ISSUED` | `n/a` | NON_CONSOLIDATING | `2026-12-29` | `4f3f25c43740` |
+| `LOW` | [254900WXVM41IL2LJB04](https://search.gleif.org/#/record/254900WXVM41IL2LJB04) — VORTEX WIND POWER LIMITED | `IE` | `ACTIVE` / `ISSUED` | `n/a` | NON_CONSOLIDATING | `2026-12-29` | `8a37e177ecb5` |
+| `LOW` | [549300DTD241O4CLYG10](https://search.gleif.org/#/record/549300DTD241O4CLYG10) — FOUNDATION FOR THE MCKNIGHT CENTER FOR THE PER | `US-OK` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-29` | `0909aef92741` |
+| `LOW` | [549300XIEY1WSCBN0J27](https://search.gleif.org/#/record/549300XIEY1WSCBN0J27) — OKLAHOMA STATE UNIVERSITY FOUNDATION | `US-OK` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-29` | `0c670cbaf4d4` |
+| `LOW` | [254900WWCDA7ZQSI2917](https://search.gleif.org/#/record/254900WWCDA7ZQSI2917) — Palistar Communications Infrastructure II Spec | `LU` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-29` | `61771060c3b7` |
+| `LOW` | [549300NV2T8A33L0PQ58](https://search.gleif.org/#/record/549300NV2T8A33L0PQ58) — ARETEC GROUP, INC. | `US-DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-29` | `d5d63b54ed63` |
+| `LOW` | [254900ST8REXTEI4YT09](https://search.gleif.org/#/record/254900ST8REXTEI4YT09) — PUMA GP LLC | `US-DE` | `ACTIVE` / `ISSUED` | `CONFORMING` | NON_CONSOLIDATING | `2026-12-29` | `19c7eec0b663` |
+| `LOW` | [549300DMB6QO1M3UTL96](https://search.gleif.org/#/record/549300DMB6QO1M3UTL96) — New York City Board Of Education Retirement Sy | `US-NY` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-29` | `62f30effcd86` |
+| `LOW` | [549300QETYPHKA78HB42](https://search.gleif.org/#/record/549300QETYPHKA78HB42) — New York City Employees Retirement System | `US-NY` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-29` | `234581adefe6` |
+| `LOW` | [549300MV5BLPG731MZ04](https://search.gleif.org/#/record/549300MV5BLPG731MZ04) — City Of New York Group Trust | `US-NY` | `ACTIVE` / `ISSUED` | `CONFORMING` | NO_KNOWN_PERSON | `2026-12-29` | `8d084ea3a0fd` |
+| `LOW` | [549300MAXEQD3T96OX22](https://search.gleif.org/#/record/549300MAXEQD3T96OX22) — New York City Police Pension Fund | `US-NY` | `ACTIVE` / `ISSUED` | `CONFORMING` | NATURAL_PERSONS | `2026-12-29` | `e7d00883a3e1` |
 
 ## KYB Risk Signal Definitions
 
